@@ -1,3 +1,0 @@
-# 42_Sistema_Operativo_Personal_de_IA_Definitivo
-
-Contenido pendiente.
